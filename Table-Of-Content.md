@@ -1,3 +1,4 @@
+# 1.Introduction
 Incremental game biasa disebut dengan game idle atau game clicking yang dimana mekanisme dari gameplay-nya hanya dengan meng-click jika itu pc atau men-tap layar jika di android/ios secara berulang-ulang.
 
 - ## 1.1 Purpose & Objective
