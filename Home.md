@@ -7,4 +7,4 @@
 
 
 # Table Of Content
-
+[1. Introduction](https://github.com/rifqi804/Technical-Design-Document/wiki/Introduction#1introduction)
