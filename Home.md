@@ -18,3 +18,5 @@
 [5. Administrative Data](https://github.com/rifqi804/Technical-Design-Document/wiki/5.-Administrative-Data)
 
 [6. Reusable Codes](https://github.com/rifqi804/Technical-Design-Document/wiki/6.-Reusable--Codes)
+
+[7. Other Notes](https://github.com/rifqi804/Technical-Design-Document/wiki/7.-Other-Notes)
