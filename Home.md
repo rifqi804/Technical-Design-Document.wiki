@@ -8,3 +8,4 @@
 
 # Table Of Content
 [1. Introduction](https://github.com/rifqi804/Technical-Design-Document/wiki/Introduction#1introduction)
+[2. Technical Overviewed](https://github.com/rifqi804/Technical-Design-Document/wiki/2.-Technical-Overview)
