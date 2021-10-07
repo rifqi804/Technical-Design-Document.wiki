@@ -14,3 +14,5 @@
 [3. Technical Features](https://github.com/rifqi804/Technical-Design-Document/wiki/3.-Technical-Feature)
 
 [4. Technical Design](https://github.com/rifqi804/Technical-Design-Document/wiki/4.-Tecnical-Design)
+
+[5. Administrative Data](https://github.com/rifqi804/Technical-Design-Document/wiki/5.-Administrative-Data)
